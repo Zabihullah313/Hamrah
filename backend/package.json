@@ -1,0 +1,5 @@
+{
+  "name": "hamrah-api", "private": true, "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {"start":"node src/main.ts","test":"node --test tests/*.test.ts"}
+}
