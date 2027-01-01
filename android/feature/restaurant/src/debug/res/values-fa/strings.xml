@@ -1,0 +1,4 @@
+<resources>
+    <string name="restaurant_preview_name">رستوران نمونه</string>
+    <string name="restaurant_preview_food">غذای نمونهٔ %1$d</string>
+</resources>

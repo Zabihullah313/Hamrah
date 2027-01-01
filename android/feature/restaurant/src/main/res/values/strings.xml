@@ -1,1 +1,34 @@
-<resources><string name="restaurant_title">Restaurant</string></resources>
+<resources>
+    <string name="restaurant_title">Restaurant management</string>
+    <string name="restaurant_open">Open</string>
+    <string name="restaurant_closed">Closed</string>
+    <string name="restaurant_edit_profile">Edit restaurant</string>
+    <string name="restaurant_name">Restaurant name</string>
+    <string name="restaurant_menu">Menu</string>
+    <string name="restaurant_add_food">Add food</string>
+    <string name="restaurant_edit_food">Edit food</string>
+    <string name="restaurant_delete_food">Delete food</string>
+    <string name="restaurant_food_name">Food name</string>
+    <string name="restaurant_price">Price (tomans)</string>
+    <string name="restaurant_price_value">%1$d tomans</string>
+    <string name="restaurant_available">Available</string>
+    <string name="restaurant_save">Save</string>
+    <string name="restaurant_edit">Edit</string>
+    <string name="restaurant_delete">Delete</string>
+    <string name="restaurant_cancel">Cancel</string>
+    <string name="restaurant_confirm_delete">Remove %1$s from the menu?</string>
+    <string name="restaurant_retry">Retry</string>
+    <string name="restaurant_refresh">Refresh</string>
+    <string name="restaurant_loading">Loading…</string>
+    <string name="restaurant_empty_menu">The menu has no items yet.</string>
+    <string name="restaurant_error_name">Enter a name.</string>
+    <string name="restaurant_error_price">Enter a whole price from 0 to 9,007,199,254,740,991 tomans.</string>
+    <string name="restaurant_error_input">Check the values and try again.</string>
+    <string name="restaurant_error_version">The menu version changed. Review the current menu before making changes.</string>
+    <string name="restaurant_error_offline">Could not reach the server. Check your connection and refresh before saving again.</string>
+    <string name="restaurant_error_sign_in">Sign in with a restaurant account.</string>
+    <string name="restaurant_error_forbidden">This account cannot manage this restaurant.</string>
+    <string name="restaurant_error_not_found">The restaurant or food was not found.</string>
+    <string name="restaurant_error_not_connected">Restaurant management is not connected to the server yet.</string>
+    <string name="restaurant_error_request">The request failed. Refresh to check the current state.</string>
+</resources>

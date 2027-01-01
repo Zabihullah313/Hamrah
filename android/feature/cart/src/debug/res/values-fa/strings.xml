@@ -1,0 +1,12 @@
+<resources>
+    <string name="cart_preview_title">پیش‌نمایش آزمایشی سبد</string>
+    <string name="cart_preview_account_a">مشتری آزمایشی الف</string>
+    <string name="cart_preview_account_b">مشتری آزمایشی ب</string>
+    <string name="cart_preview_pizza">پیتزای نمونه</string>
+    <string name="cart_preview_kebab">کباب نمونه</string>
+    <string name="cart_preview_add_pizza">افزودن پیتزای نمونه</string>
+    <string name="cart_preview_add_kebab">افزودن کباب نمونه</string>
+    <string name="cart_preview_reprice">تغییر قیمت پیتزا</string>
+    <string name="cart_preview_availability">تغییر موجودی پیتزا</string>
+    <string name="cart_preview_connection">تغییر وضعیت اتصال</string>
+</resources>

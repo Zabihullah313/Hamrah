@@ -1,0 +1,4 @@
+<resources>
+    <string name="restaurant_preview_name">Sample restaurant</string>
+    <string name="restaurant_preview_food">Sample dish %1$d</string>
+</resources>

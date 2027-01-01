@@ -1,1 +1,23 @@
-<resources><string name="food_title">غذا</string></resources>
+<resources>
+    <string name="food_title">رستوران‌ها</string>
+    <string name="food_browse_hint">برای دیدن منو، رستورانی را انتخاب کنید.</string>
+    <string name="food_menu">منو</string>
+    <string name="food_back_to_restaurants">همهٔ رستوران‌ها</string>
+    <string name="food_open">باز</string>
+    <string name="food_closed">بسته</string>
+    <string name="food_price_value">%1$d تومان</string>
+    <string name="food_available">موجود</string>
+    <string name="food_unavailable">ناموجود</string>
+    <string name="food_add_to_cart">افزودن به سبد</string>
+    <string name="food_loading">در حال بارگذاری…</string>
+    <string name="food_retry">تلاش دوباره</string>
+    <string name="food_empty_menu">این منو غذایی ندارد.</string>
+    <string name="food_empty_restaurants">رستورانی پیدا نشد.</string>
+    <string name="food_offline">اتصال به سرور برقرار نشد. پس از وصل شدن اینترنت، منو تازه می‌شود.</string>
+    <string name="food_sign_in">برای دیدن رستوران‌ها با حساب مشتری وارد شوید.</string>
+    <string name="food_not_found">این رستوران پیدا نشد.</string>
+    <string name="food_service_unavailable">بخش رستوران‌ها هنوز به سرور متصل نیست.</string>
+    <string name="food_stale_menu">سرور نسخهٔ قدیمی منو را فرستاد. برای دریافت تازه‌ترین منو دوباره تلاش کنید.</string>
+    <string name="food_menu_changed">منو تغییر کرد. در حال بارگذاری تازه‌ترین نسخه…</string>
+    <string name="food_request_failed">بارگذاری موارد انجام نشد.</string>
+</resources>

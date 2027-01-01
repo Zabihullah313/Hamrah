@@ -1,1 +1,23 @@
-<resources><string name="food_title">Food</string></resources>
+<resources>
+    <string name="food_title">Restaurants</string>
+    <string name="food_browse_hint">Choose a restaurant to see its menu.</string>
+    <string name="food_menu">Menu</string>
+    <string name="food_back_to_restaurants">All restaurants</string>
+    <string name="food_open">Open</string>
+    <string name="food_closed">Closed</string>
+    <string name="food_price_value">%1$d tomans</string>
+    <string name="food_available">Available</string>
+    <string name="food_unavailable">Unavailable</string>
+    <string name="food_add_to_cart">Add to cart</string>
+    <string name="food_loading">Loading…</string>
+    <string name="food_retry">Retry</string>
+    <string name="food_empty_menu">This menu has no items.</string>
+    <string name="food_empty_restaurants">No restaurants found.</string>
+    <string name="food_offline">Could not reach the server. The menu refreshes when your connection returns.</string>
+    <string name="food_sign_in">Sign in with a customer account to browse restaurants.</string>
+    <string name="food_not_found">This restaurant was not found.</string>
+    <string name="food_service_unavailable">Restaurant browsing is not connected to the server yet.</string>
+    <string name="food_stale_menu">The server returned an older menu. Retry to load the latest menu.</string>
+    <string name="food_menu_changed">The menu changed. Loading the latest version…</string>
+    <string name="food_request_failed">Could not load these items.</string>
+</resources>

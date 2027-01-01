@@ -1,1 +1,22 @@
-<resources><string name="search_title">Search</string></resources>
+<resources>
+    <string name="search_title">Search</string>
+    <string name="search_query">Food or restaurant name</string>
+    <string name="search_submit">Search</string>
+    <string name="search_food">Food</string>
+    <string name="search_restaurants">Restaurants</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_history_empty">Your saved searches will appear here.</string>
+    <string name="search_history_failed">Could not access your saved searches.</string>
+    <string name="search_loading">Searching…</string>
+    <string name="search_no_results">No matches found.</string>
+    <string name="search_price_value">%1$d tomans</string>
+    <string name="search_available">Available</string>
+    <string name="search_unavailable">Unavailable</string>
+    <string name="search_open">Open</string>
+    <string name="search_closed">Closed</string>
+    <string name="search_retry">Retry</string>
+    <string name="search_offline">Could not reach the server. Saved searches are still available.</string>
+    <string name="search_sign_in">Sign in with a customer account to search.</string>
+    <string name="search_service_unavailable">Search is not connected to the server yet.</string>
+    <string name="search_request_failed">Could not load search results.</string>
+</resources>

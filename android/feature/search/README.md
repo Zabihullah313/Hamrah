@@ -1,0 +1,9 @@
+# Customer search
+
+`SearchRoute()` remains callable from the starter navigation. For customer navigation, pass the verified `Session` to the overload and update or remove the route on logout/account change. Bind the shared authenticated Retrofit client to `@SearchTransport` with the `/api/v1/` base URL and the JSON converter for `Envelope`. The result callback gives navigation enough information to open a restaurant menu; it does not introduce a feature-to-feature dependency.
+
+Typing changes replace the old Paging flow immediately and debounce new requests for 300 ms. The search form stays composed while the old results collector is removed. Restaurant and food searches each request one-based pages of 20 records. Search history in Room is independent of the network: submitting a term with the keyboard or Search button, reopening a recent term, or opening a result records the normalized term and its type. Partial keystrokes are not stored.
+
+Room owns a feature-local `hamrah-search-history.db`, with its version 1 schema in `schemas/`. The key is `(customerId, query, kind)`; reads, upserts, and pruning are scoped by customer. It retains 20 recent terms per customer and does not delete another account's rows when a session ends. The shared session must retain or supply the verified account identity offline before history can be shown. If the team later moves this table into the shared database, coordinate a migration of existing history first.
+
+From `android/`, run `.\gradlew.bat testDebugUnitTest :app:assembleDebug`. With an emulator connected, run `.\gradlew.bat :feature:search:connectedDebugAndroidTest` for the Room file-reopen and two-account isolation checks. The shared APK still needs authenticated API, quick-query, reconnect, and localization acceptance checks from `docs/Acceptance.md`.

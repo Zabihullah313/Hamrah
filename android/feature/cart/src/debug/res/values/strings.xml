@@ -1,0 +1,12 @@
+<resources>
+    <string name="cart_preview_title">Cart test preview</string>
+    <string name="cart_preview_account_a">Test customer A</string>
+    <string name="cart_preview_account_b">Test customer B</string>
+    <string name="cart_preview_pizza">Sample pizza</string>
+    <string name="cart_preview_kebab">Sample kebab</string>
+    <string name="cart_preview_add_pizza">Add sample pizza</string>
+    <string name="cart_preview_add_kebab">Add sample kebab</string>
+    <string name="cart_preview_reprice">Change pizza price</string>
+    <string name="cart_preview_availability">Toggle pizza availability</string>
+    <string name="cart_preview_connection">Toggle offline</string>
+</resources>

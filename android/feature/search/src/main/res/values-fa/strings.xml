@@ -1,1 +1,22 @@
-<resources><string name="search_title">جست‌وجو</string></resources>
+<resources>
+    <string name="search_title">جست‌وجو</string>
+    <string name="search_query">نام غذا یا رستوران</string>
+    <string name="search_submit">جست‌وجو</string>
+    <string name="search_food">غذا</string>
+    <string name="search_restaurants">رستوران‌ها</string>
+    <string name="search_recent">جست‌وجوهای اخیر</string>
+    <string name="search_history_empty">جست‌وجوهای ذخیره‌شده‌تان اینجا نمایش داده می‌شوند.</string>
+    <string name="search_history_failed">دسترسی به جست‌وجوهای ذخیره‌شده ممکن نیست.</string>
+    <string name="search_loading">در حال جست‌وجو…</string>
+    <string name="search_no_results">نتیجه‌ای پیدا نشد.</string>
+    <string name="search_price_value">%1$d تومان</string>
+    <string name="search_available">موجود</string>
+    <string name="search_unavailable">ناموجود</string>
+    <string name="search_open">باز</string>
+    <string name="search_closed">بسته</string>
+    <string name="search_retry">تلاش دوباره</string>
+    <string name="search_offline">اتصال به سرور برقرار نشد. جست‌وجوهای ذخیره‌شده همچنان در دسترس‌اند.</string>
+    <string name="search_sign_in">برای جست‌وجو با حساب مشتری وارد شوید.</string>
+    <string name="search_service_unavailable">جست‌وجو هنوز به سرور متصل نیست.</string>
+    <string name="search_request_failed">بارگذاری نتایج جست‌وجو انجام نشد.</string>
+</resources>

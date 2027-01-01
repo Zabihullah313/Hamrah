@@ -1,1 +1,34 @@
-<resources><string name="restaurant_title">مدیریت رستوران</string></resources>
+<resources>
+    <string name="restaurant_title">مدیریت رستوران</string>
+    <string name="restaurant_open">باز</string>
+    <string name="restaurant_closed">بسته</string>
+    <string name="restaurant_edit_profile">ویرایش رستوران</string>
+    <string name="restaurant_name">نام رستوران</string>
+    <string name="restaurant_menu">منو</string>
+    <string name="restaurant_add_food">افزودن غذا</string>
+    <string name="restaurant_edit_food">ویرایش غذا</string>
+    <string name="restaurant_delete_food">حذف غذا</string>
+    <string name="restaurant_food_name">نام غذا</string>
+    <string name="restaurant_price">قیمت (تومان)</string>
+    <string name="restaurant_price_value">%1$d تومان</string>
+    <string name="restaurant_available">موجود</string>
+    <string name="restaurant_save">ذخیره</string>
+    <string name="restaurant_edit">ویرایش</string>
+    <string name="restaurant_delete">حذف</string>
+    <string name="restaurant_cancel">انصراف</string>
+    <string name="restaurant_confirm_delete">«%1$s» از منو حذف شود؟</string>
+    <string name="restaurant_retry">تلاش دوباره</string>
+    <string name="restaurant_refresh">تازه‌سازی</string>
+    <string name="restaurant_loading">در حال بارگذاری…</string>
+    <string name="restaurant_empty_menu">هنوز غذایی در منو نیست.</string>
+    <string name="restaurant_error_name">یک نام وارد کنید.</string>
+    <string name="restaurant_error_price">قیمت را به‌صورت عدد صحیح، از ۰ تا ۹٬۰۰۷٬۱۹۹٬۲۵۴٬۷۴۰٬۹۹۱ تومان وارد کنید.</string>
+    <string name="restaurant_error_input">مقادیر را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="restaurant_error_version">نسخهٔ منو تغییر کرده است. پیش از ویرایش، منوی فعلی را بررسی کنید.</string>
+    <string name="restaurant_error_offline">اتصال به سرور برقرار نشد. اینترنت را بررسی کنید و پیش از ذخیرهٔ دوباره، صفحه را تازه کنید.</string>
+    <string name="restaurant_error_sign_in">با حساب رستوران وارد شوید.</string>
+    <string name="restaurant_error_forbidden">این حساب اجازهٔ مدیریت این رستوران را ندارد.</string>
+    <string name="restaurant_error_not_found">رستوران یا غذا پیدا نشد.</string>
+    <string name="restaurant_error_not_connected">بخش مدیریت رستوران هنوز به سرور متصل نیست.</string>
+    <string name="restaurant_error_request">درخواست انجام نشد. برای بررسی وضعیت فعلی، صفحه را تازه کنید.</string>
+</resources>
